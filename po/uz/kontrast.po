@@ -1,0 +1,312 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kontrast\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:48+0000\n"
+"PO-Revision-Date: 2026-12-12 13:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kontrast.cpp:351
+#, kde-format
+msgid "Font size %1px is bad with the current contrast"
+msgstr "%1px şrift ölçami joriy kontrast bilan yomon"
+
+#: kontrast.cpp:354
+#, kde-format
+msgid "Font size %1px is good with the current contrast"
+msgstr "%1px şrift ölçami joriy kontrast bilan yaxşi"
+
+#: kontrast.cpp:357
+#, kde-format
+msgid "Font size %1px is perfect with the current contrast"
+msgstr "%1px şrift ölçami joriy kontrast bilan aʼlo"
+
+#: main.cpp:43
+#, kde-format
+msgctxt "@title"
+msgid "Kontrast"
+msgstr "Kontrast"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "A contrast checker application"
+msgstr "Kontrastni tekşiruvçi ilova"
+
+#: main.cpp:48
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:49
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer and creator"
+msgstr "Kuzatuvçi va yaratuvçi"
+
+#: main.cpp:53
+#, kde-format
+msgctxt "@info:credit"
+msgid "Wikipedia"
+msgstr "Vikipediya"
+
+#: main.cpp:53
+#, kde-format
+msgctxt "@info:credit"
+msgid "Text on the main page CC-BY-SA-4.0"
+msgstr "Asosiy sahifadagi matn CC-BY-SA-4.0"
+
+#: main.cpp:54
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carson Black"
+msgstr "Carson Black"
+
+#: main.cpp:54
+#, kde-format
+msgctxt "@info:credit"
+msgid "SQLite backend for favorite colors"
+msgstr "Sevimli ranglar uçun SQLite backendi"
+
+#: main.cpp:55
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: main.cpp:55
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: qml/FavoritePage.qml:22 qml/Main.qml:41
+#, kde-format
+msgctxt "@title:menu"
+msgid "Favorite Colors"
+msgstr "Sevimli ranglar"
+
+#: qml/FavoritePage.qml:63
+#, kde-format
+msgctxt "@action:tooltip"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/FavoritePage.qml:79
+#, kde-format
+msgctxt "@action:button"
+msgid "Text: %1"
+msgstr "Matn: %1"
+
+#: qml/FavoritePage.qml:84
+#, kde-format
+msgctxt "@action:button"
+msgid "Background: %1"
+msgstr "Fon: %1"
+
+#: qml/FavoritePage.qml:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: qml/FavoritePage.qml:121
+#, kde-format
+msgctxt "@info:inline"
+msgid "Background color copied to clipboard"
+msgstr "Fon rangi vaqtinçalik xotiraga nusxalandi"
+
+#: qml/FavoritePage.qml:125
+#, kde-format
+msgctxt "@info:inline"
+msgid "Text color copied to clipboard"
+msgstr "Matn rangi vaqtinçalik xotiraga nusxalandi"
+
+#: qml/FavoritePage.qml:132
+#, kde-format
+msgctxt "@info:inline"
+msgid "Color copied to clipboard"
+msgstr "Rang vaqtinçalik xotiraga nusxalandi"
+
+#: qml/HelpPage.qml:13 qml/Main.qml:47
+#, kde-format
+msgctxt "@title:menu"
+msgid "Help"
+msgstr "Yordam"
+
+#: qml/HelpPage.qml:19
+#, kde-format
+msgctxt "@title:heading"
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: qml/HelpPage.qml:24
+#, kde-format
+msgid ""
+"Contrast is the difference in color between two objects that allows them to "
+"be distinguished. In visual perception of the real world, contrast is "
+"determined by the difference in the color and brightness of the object and "
+"other objects within the same field of view."
+msgstr ""
+"Kontrast — ikkita obyekt orasidagi rang farqi bölib, ularni ajratib köriş "
+"imkonini beradi. Haqiqiy dunyoni vizual idrok etişda kontrast bir xil "
+"köriniş maydonidagi obyekt va boşqa obyektlarning rangi hamda yorqinligi "
+"farqi bilan belgilanadi."
+
+#: qml/HelpPage.qml:29
+#, kde-format
+msgid ""
+"A contrast value of 21 indicates a perfect contrast (usually black on "
+"white), and a value of 0 indicate that the two colors are the same."
+msgstr ""
+"21 kontrast qiymati mukammal kontrastni (odatda oq fonda qora), 0 qiymati "
+"esa ikkala rangning bir xil ekanligini bildiradi."
+
+#: qml/HelpPage.qml:34
+#, kde-format
+msgid ""
+"For normal text, the contrast ratio should be at least of 4.5 to conform to "
+"the WCAG AA standard and a contrast ratio of 7 or more is required to "
+"conform with the WCAG AAA standard."
+msgstr ""
+"Oddiy matn uçun WCAG AA standartiga mos kelişi uçun kontrast nisbati kamida "
+"4.5 bölişi kerak, WCAG AAA standartiga mos kelişi uçun esa 7 yoki undan "
+"yuqori kontrast nisbati talab qilinadi."
+
+#: qml/HelpPage.qml:39
+#, kde-format
+msgid ""
+"For large text, the contrast ratio should be at least of 3 to conform to the "
+"WCAG AA standard and a contrast ratio of 4.5 or more is required to conform "
+"with the WCAG AAA standard."
+msgstr ""
+"Katta matn uçun WCAG AA standartiga mos kelişi uçun kontrast nisbati kamida "
+"3 bölişi kerak, WCAG AAA standartiga mos kelişi uçun esa 4.5 yoki undan "
+"yuqori kontrast nisbati talab qilinadi."
+
+#: qml/Main.qml:26
+#, kde-format
+msgid "Kontrast"
+msgstr "Kontrast"
+
+#: qml/Main.qml:32 qml/MainPage.qml:24
+#, kde-format
+msgctxt "@title:menu"
+msgid "Contrast Checker"
+msgstr "Kontrast tekşiruvçisi"
+
+#: qml/Main.qml:53
+#, kde-format
+msgctxt "@title:menu"
+msgid "About"
+msgstr "Haqida"
+
+#: qml/MainPage.qml:46
+#, kde-format
+msgctxt "@label"
+msgid "Contrast ratio: %1"
+msgstr "Kontrast nisbati: %1"
+
+#: qml/MainPage.qml:54
+#, kde-format
+msgid "%1"
+msgstr "%1"
+
+#: qml/MainPage.qml:66
+#, kde-format
+msgid "Perfect for normal and large text"
+msgstr "Oddiy va katta matn uçun aʼlo"
+
+#: qml/MainPage.qml:66
+#, kde-format
+msgid "Perfect for large text and good for normal text"
+msgstr "Katta matn uçun aʼlo va oddiy matn uçun yaxşi"
+
+#: qml/MainPage.qml:66
+#, kde-format
+msgid "Good for large text and bad for normal text"
+msgstr "Katta matn uçun yaxşi va oddiy matn uçun yomon"
+
+#: qml/MainPage.qml:66
+#, kde-format
+msgid "Bad for large and normal text"
+msgstr "Katta va oddiy matn uçun yomon"
+
+#: qml/MainPage.qml:73
+#, kde-format
+msgid ""
+"Contrast is the difference in luminance or color that makes an object (or "
+"its representation in an image or display) distinguishable. In visual "
+"perception of the real world, contrast is determined by the difference in "
+"the color and brightness of the object and other objects within the same "
+"field of view."
+msgstr ""
+"Kontrast — obyekt (yoki uning tasvir yoki displeydagi körinişi) ajralib "
+"turişini taʼminlaydigan yoruğlik yoki rang farqidir. Haqiqiy dunyoni vizual "
+"idrok etişda kontrast bir xil köriniş maydonidagi obyekt va boşqa "
+"obyektlarning rangi hamda yorqinligi farqi bilan belgilanadi."
+
+#: qml/MainPage.qml:90
+#, kde-format
+msgctxt "@label"
+msgid "Text"
+msgstr "Matn"
+
+#: qml/MainPage.qml:119 qml/MainPage.qml:201
+#, kde-format
+msgctxt "@label"
+msgid "Hue: %1°"
+msgstr "Tus: %1°"
+
+#: qml/MainPage.qml:133 qml/MainPage.qml:215
+#, kde-format
+msgctxt "@label"
+msgid "Saturation: %1"
+msgstr "Töyinganlik: %1"
+
+#: qml/MainPage.qml:147 qml/MainPage.qml:229
+#, kde-format
+msgctxt "@label"
+msgid "Lightness: %1"
+msgstr "Yorqinlik: %1"
+
+#: qml/MainPage.qml:173
+#, kde-format
+msgctxt "@label"
+msgid "Background"
+msgstr "Fon"
+
+#: qml/MainPage.qml:246
+#, kde-format
+msgctxt "@label"
+msgid "Font size: %1px"
+msgstr "Şrift ölçami: %1px"
+
+#: qml/MainPage.qml:263
+#, kde-format
+msgctxt "@action:button"
+msgid "Invert"
+msgstr "Teskari qiliş"
+
+#: qml/MainPage.qml:269
+#, kde-format
+msgctxt "@action:button"
+msgid "Randomize"
+msgstr "Tasodifiy tanlaş"
+
+#: qml/MainPage.qml:275
+#, kde-format
+msgctxt "@action:button"
+msgid "Mark as Favorite"
+msgstr "Sevimli sifatida belgilaş"
