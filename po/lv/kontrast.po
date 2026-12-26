@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kontrast package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kontrast\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:48+0000\n"
-"PO-Revision-Date: 2024-04-05 16:07+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -43,7 +44,7 @@ msgstr "Kontrast"
 #, kde-format
 msgctxt "@title"
 msgid "A contrast checker application"
-msgstr "Kontrasta pārbaudīšanas programma"
+msgstr "Kontrasta pārbaudīšanas lietotne"
 
 #: main.cpp:48
 #, kde-format
@@ -97,7 +98,7 @@ msgstr "toms.trasuns@posteo.net"
 #, kde-format
 msgctxt "@title:menu"
 msgid "Favorite Colors"
-msgstr "Iecienītākās krāsas"
+msgstr "Iecienītās krāsas"
 
 #: qml/FavoritePage.qml:63
 #, kde-format
@@ -121,7 +122,7 @@ msgstr "Fons: %1"
 #, kde-format
 msgctxt "@action:button"
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: qml/FavoritePage.qml:121
 #, kde-format
@@ -163,7 +164,7 @@ msgid ""
 msgstr ""
 "Kontrasts ir krāsu starpība starp diviem objektiem, lai tos varētu atšķirt. "
 "Reālās pasaules vizuālajā uztverē kontrastu veido uztveres laukā esošo "
-"objektu savstarpējās atšķirības krāsā un gaišumā."
+"objektu savstarpējās atšķirības krāsā un spilgtumā."
 
 #: qml/HelpPage.qml:29
 #, kde-format
@@ -181,7 +182,7 @@ msgid ""
 "the WCAG AA standard and a contrast ratio of 7 or more is required to "
 "conform with the WCAG AAA standard."
 msgstr ""
-"Parasta teksta kontrasta attiecībai ir jābūt vismaz 4,5, lai atbilsto WCAG "
+"Parasta teksta kontrasta attiecībai ir jābūt vismaz 4,5, lai atbilstu WCAG "
 "AA standartam, bet, lai atbilstu WCAG AAA standartam, kontrastam jābūt 7 vai "
 "lielākam."
 
@@ -192,7 +193,7 @@ msgid ""
 "WCAG AA standard and a contrast ratio of 4.5 or more is required to conform "
 "with the WCAG AAA standard."
 msgstr ""
-"Lielāka teksta gadījumā atbilstība WCAG AA standarta ir panākama ar "
+"Lielāka teksta gadījumā atbilstība WCAG AA standartam ir panākama ar "
 "kontrasta attiecību 3 vai lielāku, bet 4,5 ir nepieciešamā attiecība, lai "
 "atbilstu WCAG AAA standartam."
 
@@ -217,7 +218,7 @@ msgstr "Par"
 #, kde-format
 msgctxt "@label"
 msgid "Contrast ratio: %1"
-msgstr "Kontrasta attiecība :%1"
+msgstr "Kontrasta attiecība: %1"
 
 #: qml/MainPage.qml:54
 #, kde-format
@@ -227,22 +228,22 @@ msgstr "%1"
 #: qml/MainPage.qml:66
 #, kde-format
 msgid "Perfect for normal and large text"
-msgstr "Nevainojams normālam un lielam tekstam"
+msgstr "Nevainojams parastam un lielam tekstam"
 
 #: qml/MainPage.qml:66
 #, kde-format
 msgid "Perfect for large text and good for normal text"
-msgstr "Nevainojams lielam tekstam un labs normālam tekstam"
+msgstr "Nevainojams lielam tekstam un labs parastam tekstam"
 
 #: qml/MainPage.qml:66
 #, kde-format
 msgid "Good for large text and bad for normal text"
-msgstr "Labs lielam tekstam, bet slikts normālam tekstam"
+msgstr "Labs lielam tekstam, bet slikts parastam tekstam"
 
 #: qml/MainPage.qml:66
 #, kde-format
 msgid "Bad for large and normal text"
-msgstr "Slikts lielam un normālam tekstam"
+msgstr "Slikts lielam un parastam tekstam"
 
 #: qml/MainPage.qml:73
 #, kde-format
@@ -253,10 +254,10 @@ msgid ""
 "the color and brightness of the object and other objects within the same "
 "field of view."
 msgstr ""
-"Kontrasts nozīmē objekta (vai tā reprezentāciju attēlā vai ekrānā) "
-"veidojošās krāsas spilgtuma un krāsas atšķirību, kas to padara atšķiramu. "
-"Reālās pasaules vizuālajā uztverē kontrastu veido uztveres laukā esošo "
-"objektu savstarpējās atšķirības krāsā un gaišumā."
+"Kontrasts ir spožuma vai krāsas atšķirība, kas padara objektu (vai tā "
+"attēlojumu attēlā vai ekrānā) atšķiramu. Reālās pasaules vizuālajā uztverē "
+"kontrastu veido uztveres laukā esošo objektu savstarpējās atšķirības krāsā "
+"un spilgtumā."
 
 #: qml/MainPage.qml:90
 #, kde-format
@@ -304,7 +305,7 @@ msgstr "Invertēt"
 #, kde-format
 msgctxt "@action:button"
 msgid "Randomize"
-msgstr "Nejaušas"
+msgstr "Nejauši"
 
 #: qml/MainPage.qml:275
 #, kde-format
