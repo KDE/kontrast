@@ -1,0 +1,249 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY kmyapplication "<application
+>Kontrast</application
+>">
+  <!ENTITY i18n-translatable-entity "<application
+>Çevrilebilir Varlık</application
+>">
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+]>
+<!--
+SPDX-FileCopyrightText: 2022 Vlad Rakhmanin <vladimir.rakhmanin@ucdconnect.ie>
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
+<book id="kmyapplication" lang="&language;">
+
+<!-- This header contains all of the meta-information for the document such
+as Authors, publish date, the abstract, and Keywords -->
+
+<bookinfo>
+<title
+>&kmyapplication; El Kitabı</title>
+
+<authorgroup>
+<author
+><personname
+> <firstname
+>Carl</firstname
+> <surname
+>Schwan</surname
+> </personname
+> <email
+>carl@carlschwan.eu</email
+> </author>
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<copyright>
+<year
+>2022</year>
+<holder
+>Carl Schwan</holder>
+</copyright>
+
+<date
+>2022‒09‒08</date>
+
+<releaseinfo
+>Sürüm 22.08.0</releaseinfo>
+
+<abstract>
+<para
+>&kmyapplication;, kullanıcıların renk birleşimlerinin renk görme bozukluğu olan kişiler için erişilebilir olup olmadığını doğrulamasını sağlayan bir renk karşıtlığı denetleyicisidir. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>Erişilebilirlik</keyword>
+<keyword
+>Kontrast</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+
+<para
+>&kmyapplication;, kullanıcının renkler arasındaki karşıtlık oranını denetlemesini ve sonucun renk görme bozukluğu olan kişiler için uygun olup olmadığını belirlemesini sağlar. Renkler çeşitli yollarla seçilebilir; örneğin, hex değerleri elle girilerek veya renk seçici aracıyla ekrandaki herhangi bir renk değeri seçilerek. </para>
+
+<para
+>Bu uygulamanın yaptığı karşıtlık oranı denetimi, iki nesne arasındaki, onların ayırt edilmesini sağlayan renk farkıyla ilgilidir. 21 karşıtlık değeri kusursuz bir karşıtlığı (genellikle beyaz üzerine siyah), 0 değeri ise iki rengin aynı olduğunu gösterir. Renkler, Web İçeriği Erişilebilirlik Yönergeleri’ne (<quote
+>WCAG</quote
+>) göre denetlenir. </para>
+
+</chapter>
+
+
+<chapter id="using-kapp">
+<title
+>&kmyapplication; Kullanımı</title>
+
+
+<para>
+<screenshot>
+<screeninfo
+>&kmyapplication; ekran görüntüsü</screeninfo>
+	<mediaobject>
+	  <imageobject>
+	    <imagedata fileref="main.png" format="PNG"/>
+	  </imageobject>
+	  <textobject>
+	    <phrase
+>&kmyapplication; ekran görüntüsü</phrase>
+	  </textobject>
+	</mediaobject>
+</screenshot>
+</para>
+
+<para
+>Uygulamayı açtıktan sonra yukarıdakine benzer bir ekranla karşılaşırsınız; bu, &kmyapplication; uygulamasının ana ekranıdır ve özelliklerinin çoğunu içerir. Örnek olarak rastgele seçilmiş bir metin rengi, bir arka plan rengi ve bunların karşıtlık oranı görüntülenir. </para>
+
+<sect1 id="kapp-color-select">
+<title
+>Metin ve Arka Plan Renklerini Seçme</title>
+<para
+>Karşılaştırılacak renkleri seçmenin beş ana yolu vardır. Bunlar aşağıda özetlenmiştir. </para>
+
+<sect2 id="hex-values">
+<title
+>Hex Değerleri Girme</title>
+<para
+>Denetlemek istediğiniz renklerin hex değerlerini biliyorsanız bunları doğrudan girebilirsiniz. Bunun için ekrandaki örnek rengin hex değerine tıklayın ve istediğiniz değeri yazın.</para>
+</sect2>
+
+<sect2 id="color-picker">
+<title
+>Renk Seçicisi</title>
+<para
+>Ekranınızda, örneğin bir görselde bulunan bir rengi kullanmak istiyorsanız bu rengi doğrudan uygulamaya girmek için renk seçici aracını kullanabilirsiniz. Bunun için seçili rengin hex değerinin sağındaki renk seçici simgesine ve ardından ekranda örneklemek istediğiniz renge tıklayın. Böylece renk, uygulamada seçilir.</para>
+</sect2>
+
+<sect2 id="hue">
+<title
+>Ton, Doygunluk ve Açıklık</title>
+<para
+>Bazı değişikliklerin karşıtlığı etkileyip etkilemediğini görmek için geçerli seçiminize ince ayar yapmak isterseniz ton, doygunluk ve açıklık sürgülerini kullanabilirsiniz. Bunlar, geçerli seçimin hex değerinin altında bulunur. Siz bu sürgülerde değişiklik yaptıkça renk seçimi kendiliğinden güncellenir.</para>
+</sect2>
+
+<sect2 id="invert">
+<title
+>Tersine Çevir</title>
+<para
+><guimenuitem
+>Tersine Çevir</guimenuitem
+> düğmesi, seçili iki rengin yerini değiştirir; arka plan rengini metin rengi, metin rengini de arka plan rengi yapar.</para>
+</sect2>
+
+<sect2 id="randomize">
+<title
+>Rastgeleleştir</title>
+<para
+><guimenuitem
+>Rastgeleleştir</guimenuitem
+> düğmesi, hem arka plana hem de metne rastgele renkler atar.</para>
+</sect2>
+</sect1>
+
+<sect1 id="result">
+<title
+>Karşıtlık Sonucu</title>
+<para
+>Seçiminizin sonucu olan karşıtlık oranı, bu karşıtlığın çeşitli boyutlardaki metinler için ne kadar uygun olduğunu açıklayan kısa bir notla birlikte ekranın üstünde gösterilir. Bu metin, renk değerlerinde değişiklik yapıldıkça kendiliğinden güncellenir. </para>
+</sect1>
+
+<sect1 id="favorite">
+<title
+>Sık Kullanılanlar</title>
+<para
+>&kmyapplication;, sonradan başvurmak üzere sık kullanılan renk birleşimlerini kaydetmenizi sağlar. Bunun için ekranın altında bulunan <guimenuitem
+>Sık Kullanılanlara Ekle</guimenuitem
+> düğmesine basın. Bu renk birleşimlerine, bir sonraki bölümde daha ayrıntılı açıklandığı gibi <guimenuitem
+>Sık Kullanılan Renkler</guimenuitem
+> menü ögesinden yeniden erişilebilir. </para>
+</sect1>
+</chapter>
+
+<chapter id="menu">
+<title
+>Menü Seçenekleri</title>
+
+<para
+>Bu bölümde, sol üst köşedeki <guimenu
+>Menü</guimenu
+> simgesine tıklandıktan sonra erişilebilen tüm uygulama özellikleri açıklanır. </para>
+
+<sect1 id="contrast-checker">
+<title
+>Karşıtlık Denetimcisi</title>
+<para
+>Bu, uygulamanın varsayılan ekranıdır; kullanıcının renk seçmesini ve bunların karşıtlık oranını görüntülemesini sağlar. İşlevler, önceki bölümde açıklanmıştır. </para>
+</sect1>
+
+<sect1 id="fave-colors">
+<title
+>Sık Kullanılan Renkler</title>
+<para
+>Bu ekran, <guimenuitem
+>Karşıtlık Denetimcisi</guimenuitem
+> ekranında “sık kullanılan” olarak kaydedilen tüm renk birleşimlerini içerir. Renk birleşimleri, <guimenuitem
+>Kaldır</guimenuitem
+> düğmesine basılarak silinebilir. </para>
+</sect1>
+
+<sect1 id="help">
+<title
+>Yardım</title>
+<para
+>Bu ekran, uygulamanın arkasındaki kuramın kısa bir özetini içerir; karşıtlığın nasıl çalıştığını ve karşıtlık oranının WCAG standardına göre en iyi nasıl yorumlanacağını açıklar. </para>
+</sect1>
+
+<sect1 id="about">
+<title
+>Hakkında</title>
+<para
+>Bu ekran, yazarlar ve kullanılan kitaplıklar gibi uygulamayla ilgili bazı genel bilgileri içerir. Kullanıcıların karşılaştıkları hataları geliştiricilere bildirmesini sağlayan bir düğme de vardır. </para>
+</sect1>
+
+</chapter>
+
+<chapter id="credits">
+
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&kmyapplication; </para>
+<para
+>Program telif hakkı 2020–2022 Carl Schwan <email
+>carl@carlschwan.eu</email
+> </para>
+
+<para
+>Belgelendirme telif hakkı &copy; 2022 Vlad Rakhmanin <email
+>vladimir.rakhmanin@ucdconnect.ie</email
+> </para
+>&underGPL; </chapter>
+
+&documentation.index;
+</book>
